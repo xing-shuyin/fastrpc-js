@@ -1,6 +1,6 @@
-# FastRPC.js
+# fastrpc-js
 
-FastRPC.js 是一个轻量级、类型感知的 JavaScript/Node.js 远程过程调用（RPC）框架，兼容 [fastrpc-py](https://github.com/xing-shuyin/fastrpc)。它允许你在服务端暴露函数，并在客户端像调用本地函数一样远程调用它们，同时自动处理类型转换、文件上传与返回、本地/远程模式切换等复杂逻辑。
+[fastrpc-js](https://github.com/xing-shuyin/fastrpc-js) 是一个轻量级、类型感知的 JavaScript/Node.js 远程过程调用（RPC）框架，兼容 [fastrpc-py](https://github.com/xing-shuyin/fastrpc)。它允许你在服务端暴露函数，并在客户端像调用本地函数一样远程调用它们，同时自动处理类型转换、文件上传与返回、本地/远程模式切换等复杂逻辑。
 
 ## 特性
 
