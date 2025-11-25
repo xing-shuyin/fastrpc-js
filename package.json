@@ -1,0 +1,38 @@
+{
+	"name": "fastrpc-js",
+	"version": "0.0.1",
+	"description": "FastRpc JavaScript Client",
+	"type": "module",
+	"keywords": [
+		"rpc",
+		"fastapi",
+		"python",
+		"express",
+		"microservice"
+	],
+	"author": "xing-shuyin@qq.com",
+	"license": "MIT",
+	"engines": {
+		"node": ">=16.0.0"
+	},
+	"main": "./fastrpc.cjs",
+	"exports": {
+		".": {
+			"require": "./fastrpc.cjs",
+			"import": "./fastrpc.js"
+		}
+	},
+	"dependencies": {
+		"axios": "^1.13.2",
+		"express": "^5.1.0",
+		"form-data": "^4.0.5",
+		"multer": "^2.0.2",
+		"uuid": "^13.0.0"
+	},
+	"devDependencies": {
+		"@types/express": "^5.0.5",
+		"@types/multer": "^2.0.0",
+		"@types/node": "^24.10.1",
+		"typescript": "^5.9.3"
+	}
+}
