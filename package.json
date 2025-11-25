@@ -15,6 +15,13 @@
 	"engines": {
 		"node": ">=16.0.0"
 	},
+	"files": [
+		"fastrpc.js",
+		"test.js",
+		"fastrpc.cjs",
+		"README.md",
+		"LICENSE"
+	],
 	"main": "./fastrpc.cjs",
 	"exports": {
 		".": {
